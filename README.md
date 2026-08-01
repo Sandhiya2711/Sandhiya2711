@@ -1,104 +1,203 @@
-<h1 align="center">Hi 👋, I'm Sandhiya</h1>
+# <div align="center">
 
-<h3 align="center">
-AI & Data Science Student | Full Stack Developer | Data Analytics Enthusiast
-</h3>
+# 👋 Hi, I'm **Sandhiya**
 
----
+### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 📊 Data Analytics Enthusiast
 
-## 👩‍💻 About Me
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Building+Smart+AI+Solutions;Always+Learning+New+Technologies" />
 
-🎓 AI & Data Science Student
-
-💻 Passionate about Web Development, Machine Learning and Data Analytics
-
-🌱 Currently learning
-- Python
-- React
-- Streamlit
-- IBM Watson Studio
-- Data Visualization
-
-🚀 Interested in
-- Artificial Intelligence
-- Healthcare Analytics
-- IoT Projects
-- Smart Agriculture
-- Accessibility Technologies
+</div>
 
 ---
 
-## 🛠 Tech Stack
+## 🌟 About Me
 
-### Languages
+🎓 Final Year **AI & Data Science** Student
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+💡 Passionate about building intelligent applications using **Artificial Intelligence**, **Data Science**, and **Web Technologies**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+💻 I enjoy developing real-world projects that solve meaningful problems.
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+🌱 Currently Learning
 
-### Web Development
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+* 🐍 Python
+* ⚛ React
+* 🎨 Tailwind CSS
+* 📊 Streamlit
+* 🤖 Machine Learning
+* ☁ IBM Watson Studio
 
 ---
 
-## 📊 Data Science
+## 🚀 Areas of Interest
 
-- Pandas
-- NumPy
-- Matplotlib
-- Plotly
-- Streamlit
-- Scikit-Learn
+✨ Artificial Intelligence
 
----
+🏥 Healthcare Analytics
 
-## 🚀 Featured Projects
+🌾 Smart Agriculture
 
-### 🗳 AbleVote
-Accessible Online Voting System for Disabled People.
+📡 Internet of Things (IoT)
 
-### 🧠 Mental Health Survey Dashboard
-Interactive Dashboard using Streamlit & IBM Watson Studio.
+♿ Accessibility Technologies
 
-### 🌱 AGROTECH
-Oilseed Crop Stress Detection & Prediction using AI.
+📈 Data Visualization
 
-### ❄ Smart Cold Chain Monitoring and Integrity Tag
-IoT-based Cold Chain Monitoring System.
+🌐 Full Stack Web Development
 
 ---
 
-## 📈 GitHub Stats
+# 💻 Tech Stack
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+### 👨‍💻 Programming Languages
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight)
+<p align="center">
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight)
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript"/>
+
+</p>
+
+### 🌐 Frontend Development
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind"/>
+
+</p>
+
+### 📊 Data Science & AI
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python"/>
+
+</p>
+
+* Pandas
+* NumPy
+* Matplotlib
+* Plotly
+* Streamlit
+* Scikit-Learn
 
 ---
 
-## 📫 Connect with Me
+# 🚀 Featured Projects
 
-📧 Email : sandhiyaganesan727@gmail.com
+## 🗳 AbleVote
 
-💼 LinkedIn : 
+**Accessible Online Voting System for Disabled People**
+
+✨ Features
+
+* Secure Authentication
+* Accessibility Friendly Interface
+* Easy Voting Experience
+* Inclusive Digital Voting Platform
+
+---
+
+## 🧠 Mental Health Survey Dashboard
+
+Interactive dashboard built using **Streamlit** & **IBM Watson Studio**
+
+📊 Features
+
+* Interactive Charts
+* Survey Analytics
+* Data Visualization
+* User-friendly Dashboard
+
+---
+
+## 🌱 AGROTECH
+
+**AI-powered Oilseed Crop Stress Detection**
+
+🌾 Features
+
+* AI Prediction
+* Crop Monitoring
+* Smart Agriculture
+* Data Analytics Dashboard
+
+---
+
+## ❄ Smart Cold Chain Monitoring
+
+IoT-based Vaccine & Medical Supply Monitoring System
+
+📦 Features
+
+* Live Temperature Monitoring
+* Smart Integrity Tag
+* GPS Tracking
+* Alert Notification
+* Cloud Dashboard
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophy
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
+
+</p>
+
+---
+
+# 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🌐 Connect With Me
+
+<p align="center">
+
+📧 **Email**
+sandhiyaganesan727@gmail.com
+
+💼 **LinkedIn**
+
 https://www.linkedin.com/in/sandhiya-g
 
-
-🌐 Portfolio : Coming Soon
+</p>
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+## 💙 "Code • Learn • Build • Inspire"
+
+⭐ **Thank you for visiting my GitHub Profile!**
+
+If you like my projects, don't forget to **Star ⭐** them.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=120&section=footer"/>
+
+</div>
