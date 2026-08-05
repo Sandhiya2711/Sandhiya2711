@@ -1,191 +1,224 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6C63FF,50:00C2FF,100:00F5A0&text=Sandhiya&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
+# 🤖 AI.SYSTEM.INIT()
 
-# 👋 Welcome to My Digital Workspace
+```python
+Loading Developer Profile...
+████████████████████ 100%
 
-### 💡 *Transforming Ideas into Intelligent Solutions*
+Developer : Sandhiya
+Status    : Online 🟢
+Role      : AI & Data Science Engineer
+Mission   : Building Intelligent Solutions
+```
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1200&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Explorer;Backend+Developer;IoT+Innovator;Building+Projects+That+Solve+Real+Problems"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Full+Stack+Developer;Machine+Learning+Explorer;IoT+Innovator;Future+AI+Architect;Welcome+to+My+Digital+Universe"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Sandhiya&fontSize=60&fontColor=00F5FF&animation=fadeIn"/>
 
 </div>
 
 ---
 
-# 🚀 Who Am I?
+# 🧠 AI PROFILE
 
-```python
-class Sandhiya:
-
-    def __init__(self):
-        self.role = "AI & Data Science Student"
-        self.location = "India"
-        self.languages = [
-            "Python",
-            "Java",
-            "C++",
-            "C",
-            "JavaScript"
-        ]
-
-        self.frontend = [
-            "HTML",
-            "CSS",
-            "Bootstrap",
-            "React",
-            "Tailwind CSS"
-        ]
-
-        self.backend = [
-            "Node.js",
-            "Express.js",
-            "Firebase"
-        ]
-
-        self.database = [
-            "MySQL",
-            "MongoDB",
-            "SQLite"
-        ]
-
-        self.interests = [
-            "Artificial Intelligence",
-            "Machine Learning",
-            "IoT",
-            "Data Science",
-            "Full Stack Development"
-        ]
-
-    def motto(self):
-        return "Learn • Build • Innovate"
-
-me = Sandhiya()
-
-print(me.motto())
+```yaml
+Name        : Sandhiya
+Role        : AI & Data Science Student
+Focus       : Artificial Intelligence
+Experience  : Full Stack Development
+Learning    : Every Single Day
+Goal        : Build AI that improves lives
+Status      : Innovating...
 ```
 
 ---
 
-# ⚡ What I Love Building
+# 🤖 AI CORE MODULES
 
-🤖 Artificial Intelligence Applications
+```
+🧠 Machine Learning
 
-📊 Data Analytics Dashboards
+📊 Data Analytics
 
-🌐 Full Stack Web Applications
+🌐 Full Stack Development
 
-📡 IoT Smart Systems
+📡 Internet of Things
 
-🏥 Healthcare Technology
+🏥 Healthcare AI
 
-🌾 Smart Agriculture Solutions
+🌾 Smart Agriculture
 
-📱 Responsive Websites
+📈 Business Intelligence
 
-☁ Cloud Based Applications
+☁ Cloud Computing
+
+⚡ Backend Engineering
+
+🔐 Secure Applications
+```
 
 ---
 
-# 🛠 Tech Arsenal
+# ⚙️ TECH MATRIX
 
-### 💻 Languages
+## 👨‍💻 Languages
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
 </p>
 
-### 🎨 Frontend
+## 🎨 Frontend
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind"/>
 </p>
 
-### ⚙ Backend
+## ⚡ Backend
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,firebase"/>
 </p>
 
-### 🗄 Database
+## 🗄 Database
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase"/>
 </p>
 
-### 🤖 AI / ML
+## 🤖 AI Stack
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,tensorflow"/>
 </p>
 
-### 🛠 Tools
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma"/>
-</p>
+TensorFlow • Scikit-Learn • Pandas • NumPy • OpenCV • Streamlit • Plotly • Matplotlib
 
 ---
 
-# 🚀 Highlight Projects
+# 🚀 PROJECT DATABASE
 
 🗳 AbleVote
 
+AI-powered accessible voting system
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
 🧠 Mental Health Dashboard
+
+Machine Learning + Data Analytics
+
+━━━━━━━━━━━━━━━━━━━━━━━
 
 🌾 AGROTECH
 
+AI Crop Prediction Platform
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
 ❄ Smart Cold Chain Monitoring
+
+AI + IoT Healthcare Solution
+
+━━━━━━━━━━━━━━━━━━━━━━━
 
 💧 Borewell Management System
 
-👥 CRM System
+Digital Business Platform
+
+━━━━━━━━━━━━━━━━━━━━━━━
+
+👥 CRM Application
+
+Java Desktop Solution
 
 ---
 
-# 🌱 Current Focus
+# 🛰 CURRENT AI TRAINING
 
-✔ AI Engineering
+```
+Python               ██████████████ 95%
 
-✔ Backend Development
+Java                 ████████████   90%
 
-✔ Machine Learning
+Machine Learning     ███████████    88%
 
-✔ REST APIs
+React                █████████      82%
 
-✔ Cloud Computing
+Node.js              ████████       78%
 
-✔ Deep Learning
+Firebase             ███████        75%
 
-✔ Data Visualization
+SQL                  ██████████     85%
+
+Data Analytics       ████████████   92%
+```
 
 ---
 
-# 📫 Let's Connect
+# 🧠 DAILY AI PROCESS
 
-📧 **Email**
+```text
+Wake Up
+    │
+    ▼
+Learn Something New
+    │
+    ▼
+Build a Project
+    │
+    ▼
+Debug Errors
+    │
+    ▼
+Push to GitHub
+    │
+    ▼
+Repeat Forever ♾️
+```
 
-sandhiyaganesan727@gmail.com
+---
 
-💼 **LinkedIn**
+# 💡 AI THINKING ENGINE
 
-https://www.linkedin.com/in/sandhiya-g
+```python
+while True:
 
-🌐 **GitHub**
+    Learn()
 
-https://github.com/Sandhiya2711
+    Build()
+
+    Improve()
+
+    Share()
+
+    Repeat()
+```
+
+---
+
+# 🌍 CONNECT
+
+📧 sandhiyaganesan727@gmail.com
+
+💼 linkedin.com/in/sandhiya-g
+
+🌐 github.com/Sandhiya2711
 
 ---
 
 <div align="center">
 
-## 💙 Developer Philosophy
+# 🤖 AI MOTTO
 
-> **"Every line of code is an opportunity to learn, innovate, and create meaningful impact."**
+### "I don't just write code. I teach machines to solve real-world problems."
 
-⭐ Thanks for visiting my profile.
+### 🚀 Future AI Engineer
 
-🚀 *Code with Passion • Learn without Limits • Build for Impact*
+### 💙 Powered by Curiosity
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00C2FF,100:00F5A0&height=140&section=footer"/>
+### ⭐ Thanks for Visiting
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:007CF0,100:6C63FF&height=180&section=footer"/>
 
 </div>
