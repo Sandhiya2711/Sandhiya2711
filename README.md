@@ -1,335 +1,170 @@
 <div align="center">
 
-# 👋 Hi, I'm **Sandhiya**
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6C63FF,50:00C2FF,100:00F5A0&text=Sandhiya&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=40"/>
 
-### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 🤖 AI Enthusiast | 📊 Data Analytics
+# 👋 Welcome to My Digital Workspace
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Backend+Developer;Building+Smart+AI+Solutions;Always+Learning+New+Technologies" />
+### 💡 *Transforming Ideas into Intelligent Solutions*
 
-![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile%20Views&color=0e75b6&style=flat)
-
-[![GitHub followers](https://img.shields.io/github/followers/Sandhiya2711?style=social)](https://github.com/Sandhiya2711)
-[![GitHub stars](https://img.shields.io/github/stars/Sandhiya2711?style=social)](https://github.com/Sandhiya2711)
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1200&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Explorer;Backend+Developer;IoT+Innovator;Building+Projects+That+Solve+Real+Problems"/>
 
 </div>
 
 ---
 
-# 🌟 About Me
+# 🚀 Who Am I?
 
-🎓 AI & Data Science Student
+```python
+class Sandhiya:
 
-💻 Passionate Full Stack Developer
+    def __init__(self):
+        self.role = "AI & Data Science Student"
+        self.location = "India"
+        self.languages = [
+            "Python",
+            "Java",
+            "C++",
+            "C",
+            "JavaScript"
+        ]
 
-🤖 Enthusiastic about Artificial Intelligence & Machine Learning
+        self.frontend = [
+            "HTML",
+            "CSS",
+            "Bootstrap",
+            "React",
+            "Tailwind CSS"
+        ]
 
-📊 Interested in Data Analytics & Business Intelligence
+        self.backend = [
+            "Node.js",
+            "Express.js",
+            "Firebase"
+        ]
 
-🌐 Love building modern web applications
+        self.database = [
+            "MySQL",
+            "MongoDB",
+            "SQLite"
+        ]
 
-🚀 Passionate about solving real-world problems using technology
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "IoT",
+            "Data Science",
+            "Full Stack Development"
+        ]
 
-🌱 Always learning new technologies and frameworks
+    def motto(self):
+        return "Learn • Build • Innovate"
 
-🎯 Career Goal: AI Engineer | Full Stack Developer
+me = Sandhiya()
 
----
-
-# 🌱 Currently Learning
-
-- Python
-- Java
-- C++
-- React.js
-- Node.js
-- Express.js
-- Firebase
-- SQL
-- MongoDB
-- Tailwind CSS
-- Streamlit
-- TensorFlow
-- Deep Learning
-- IBM Watson Studio
-- REST APIs
-- Docker
-
----
-
-# 🚀 Areas of Interest
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 📊 Data Science
-- 📈 Data Analytics
-- 📉 Data Visualization
-- 🌐 Full Stack Development
-- ☁ Cloud Computing
-- 📡 Internet of Things (IoT)
-- 🏥 Healthcare Analytics
-- 🌾 Smart Agriculture
-- ♿ Accessibility Technologies
-- 🔒 Cyber Security
-- 📱 Mobile Applications
-- ⚙ Software Engineering
+print(me.motto())
+```
 
 ---
 
-# 💻 Tech Stack
+# ⚡ What I Love Building
 
-## 👨‍💻 Programming Languages
+🤖 Artificial Intelligence Applications
+
+📊 Data Analytics Dashboards
+
+🌐 Full Stack Web Applications
+
+📡 IoT Smart Systems
+
+🏥 Healthcare Technology
+
+🌾 Smart Agriculture Solutions
+
+📱 Responsive Websites
+
+☁ Cloud Based Applications
+
+---
+
+# 🛠 Tech Arsenal
+
+### 💻 Languages
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
 </p>
 
----
-
-## 🌐 Frontend Development
+### 🎨 Frontend
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind"/>
 </p>
 
----
-
-## ⚙ Backend Development
+### ⚙ Backend
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=nodejs,express,firebase"/>
 </p>
 
----
-
-## 🗄 Database
+### 🗄 Database
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase"/>
 </p>
 
----
-
-## 🤖 AI & Data Science
+### 🤖 AI / ML
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=python,tensorflow"/>
 </p>
 
-### Libraries
-
-- Pandas
-- NumPy
-- Scikit-Learn
-- Matplotlib
-- Plotly
-- Streamlit
-- TensorFlow
-- Keras
-- OpenCV
-
----
-
-## 🛠 Tools
+### 🛠 Tools
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma"/>
 </p>
 
-### Other Platforms
+---
 
-- IBM Watson Studio
-- Google Colab
-- Jupyter Notebook
-- Canva
+# 🚀 Highlight Projects
+
+🗳 AbleVote
+
+🧠 Mental Health Dashboard
+
+🌾 AGROTECH
+
+❄ Smart Cold Chain Monitoring
+
+💧 Borewell Management System
+
+👥 CRM System
 
 ---
 
-# 🚀 Skills
+# 🌱 Current Focus
 
-✅ Full Stack Web Development
+✔ AI Engineering
 
-✅ Frontend Development
+✔ Backend Development
 
-✅ Backend Development
+✔ Machine Learning
 
-✅ REST API Integration
+✔ REST APIs
 
-✅ Database Design
+✔ Cloud Computing
 
-✅ Machine Learning
+✔ Deep Learning
 
-✅ Data Analytics
-
-✅ Dashboard Development
-
-✅ Problem Solving
-
-✅ Object-Oriented Programming
-
-✅ Git & GitHub
-
-✅ Team Collaboration
+✔ Data Visualization
 
 ---
 
-# 🚀 Featured Projects
-
-## 🗳 AbleVote
-
-### Accessible Online Voting System for Disabled People
-
-### Features
-
-- Secure Login
-- OTP Authentication
-- Accessibility Friendly Interface
-- Voice Assistance
-- Inclusive Digital Voting Platform
-
----
-
-## 🧠 Mental Health Survey Dashboard
-
-### Streamlit + IBM Watson Studio
-
-### Features
-
-- Interactive Dashboard
-- Data Analytics
-- Data Visualization
-- Survey Reports
-- Machine Learning Insights
-
----
-
-## 🌱 AGROTECH
-
-### AI-powered Oilseed Crop Stress Detection
-
-### Features
-
-- AI Prediction
-- Crop Monitoring
-- Smart Agriculture
-- Dashboard
-- Weather Analytics
-
----
-
-## ❄ Smart Cold Chain Monitoring
-
-### AI + IoT Vaccine Monitoring System
-
-### Features
-
-- Live Temperature Monitoring
-- Humidity Monitoring
-- GPS Tracking
-- Smart Integrity Tag
-- Cloud Dashboard
-- Alert Notifications
-- Tamper Detection
-
----
-
-## 💧 Borewell Management System
-
-### Features
-
-- Customer Management
-- Online Booking
-- GPS Location
-- Invoice Generation
-- Multi-language Support
-
----
-
-## 👥 Customer Relationship Management
-
-### Java Swing Desktop Application
-
-### Features
-
-- Login
-- Customer Records
-- CRUD Operations
-- Dashboard
-- Reports
-
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sandhiya2711&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🏅 Achievements
-
-🏆 AI & Data Science Student
-
-💻 Full Stack Developer
-
-🤖 AI & Machine Learning Enthusiast
-
-📊 Data Analytics Explorer
-
-🌾 Smart Agriculture Projects
-
-❄ IoT Healthcare Projects
-
-🚀 Open Source Learner
-
----
-
-# 💡 Coding Profiles
-
-- 💻 LeetCode
-- 💻 HackerRank
-- 💻 GeeksforGeeks
-- 💻 CodeChef
-
----
-
-# 📫 Connect With Me
-
-<div align="center">
+# 📫 Let's Connect
 
 📧 **Email**
 
-**sandhiyaganesan727@gmail.com**
+sandhiyaganesan727@gmail.com
 
 💼 **LinkedIn**
 
@@ -339,24 +174,18 @@ https://www.linkedin.com/in/sandhiya-g
 
 https://github.com/Sandhiya2711
 
-</div>
-
 ---
 
 <div align="center">
 
-## 💬 Quote
+## 💙 Developer Philosophy
 
-### *"Turning ideas into intelligent solutions through code."*
+> **"Every line of code is an opportunity to learn, innovate, and create meaningful impact."**
 
----
+⭐ Thanks for visiting my profile.
 
-## ❤️ Thanks for Visiting My Profile
+🚀 *Code with Passion • Learn without Limits • Build for Impact*
 
-⭐ If you like my projects, don't forget to **Star** my repositories.
-
-🚀 Keep Learning • Keep Building • Keep Innovating
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=140&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:00C2FF,100:00F5A0&height=140&section=footer"/>
 
 </div>
