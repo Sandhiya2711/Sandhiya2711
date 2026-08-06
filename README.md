@@ -1,170 +1,319 @@
-Create an ultra-modern GitHub Profile README in a premium Glassmorphism UI style.
+<div align="center">
 
-Theme:
-- Dark futuristic background (#09090B)
-- Glassmorphism cards with blur effect
-- Neon cyan, purple, blue glow
-- Rounded corners (20px)
-- Soft shadows
-- Clean spacing
-- Apple WWDC + Linear + Vercel inspired design
-- Premium dashboard layout
-- Minimal and elegant
-- Responsive desktop layout
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=220&section=header&text=Hi,%20I'm%20Sandhiya&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-Header Section:
-- Circular profile photo with glowing neon ring
-- Large heading:
-  Hi, I'm Sandhiya 👋
-- Subtitle:
-  AI & Data Science Student | Full Stack Developer | AI Enthusiast
-- Animated coding icon
-- Beautiful floating particles
-- Glass badges:
-  💻 Full Stack Developer
-  🤖 AI & ML Enthusiast
-  📊 Data Analytics
-  🌾 Smart Agriculture
-  ❄ IoT Projects
-  🚀 Open Source Learner
+# 👋 Hi, I'm Sandhiya
 
-Stats Card:
-Display in one glass card:
-- Contributions
-- Public Repositories
-- Followers
-- Following
-Use glowing icons.
+### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 🤖 AI Enthusiast | 📊 Data Analytics
 
-Second Row (3 Glass Cards)
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Apache+Spark+Developer;Open+Source+Learner" />
 
-About Me
-- AI & Data Science Student
-- Passionate Full Stack Developer
-- Love building intelligent solutions
-- Interested in AI & Analytics
-- Exploring new technologies
-- Goal: AI Engineer
+![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile+Views&color=0e75b6&style=for-the-badge)
 
-Tech Stack
-Use modern icons:
-Python
-Java
-C
-C++
-JavaScript
-HTML
-CSS
-React
-Node.js
-Express
-MongoDB
-MySQL
-Git
-GitHub
-Docker
-VS Code
-TensorFlow
-Apache Spark
-Scala
+<a href="https://github.com/Sandhiya2711">
+<img src="https://img.shields.io/github/followers/Sandhiya2711?label=Followers&style=for-the-badge"/>
+</a>
 
-Currently Learning
-Animated progress bars:
-Apache Spark 90%
-Scala 85%
-Machine Learning 80%
-Deep Learning 75%
-Cloud Computing 70%
-Generative AI 65%
+<a href="https://github.com/Sandhiya2711">
+<img src="https://img.shields.io/github/stars/Sandhiya2711?affiliations=OWNER&style=for-the-badge"/>
+</a>
 
-Featured Projects Section
-Create premium glass project cards:
+</div>
 
-1.
-Smart Cold-Chain Monitoring System
-AI + IoT
-ESP32
-Dashboard
-Temperature
-Humidity
-Shock
-Tamper
+---
 
-2.
-Mental Health Survey Dashboard
-Python
-Streamlit
-IBM Watson
-Sentiment Analysis
+# 🌟 About Me
 
-3.
-AbleVote
-Accessible Online Voting
-OTP
-Security
-Accessibility
+🎓 AI & Data Science Student
 
-4.
-Apache Spark Analytics
-Scala
-Spark SQL
-Big Data
+💻 Passionate Full Stack Developer
 
-5.
-Java CRM
-Java Swing
-CRUD
-Dashboard
+🤖 AI & Machine Learning Enthusiast
 
-Analytics Row
+📊 Data Analytics Explorer
 
-GitHub Stats
-Circular charts
-Professional graphs
+🌾 Interested in Smart Agriculture Solutions
 
-GitHub Streak
-Modern glowing chart
+❄ Building IoT-Based Healthcare Applications
 
-Contribution Graph
-GitHub contribution heatmap
+⚡ Love solving real-world problems through technology
 
-GitHub Trophies
-Beautiful achievement badges
+🌱 Currently learning Apache Spark, Scala, Cloud Computing & Generative AI
 
-Coding Profiles
-Premium icon cards for:
-LeetCode
-HackerRank
-GeeksforGeeks
-CodeChef
+🎯 Goal: Become an AI Engineer and Full Stack Developer
 
-Contact Section
+---
 
-Glass cards with icons:
-📧 sandhiyaganesan727@gmail.com
-💼 linkedin.com/in/sandhiya-g
-🌐 github.com/Sandhiya2711
+# 🚀 Featured Projects
 
-Footer
+### 🚛 Smart Cold-Chain Monitoring & Integrity System
 
-Glassmorphism footer with neon wave
+- ESP32 + IoT
+- Temperature Monitoring
+- Humidity Monitoring
+- Shock Detection
+- Tamper Detection
+- Freshness Score
+- AI Dashboard
+- Apache Spark Analytics
 
-Quote:
-"Turning ideas into intelligent solutions through code."
+---
 
-Below:
-Thanks for Visiting My Profile ❤️
+### 🧠 Mental Health Survey Dashboard
 
-Keep Learning • Keep Building • Keep Innovating
+- Python
+- Streamlit
+- IBM Watson Studio
+- Plotly
+- Dashboard
+- Sentiment Analysis
 
-Design Style:
-- Apple WWDC
-- Linear.app
-- Vercel
-- Glassmorphism
-- Cyber Blue Neon
-- Premium Developer Portfolio
-- Ultra HD
-- Professional
-- Minimal
-- Modern
+---
+
+### 🗳 AbleVote
+
+Accessible Online Voting System
+
+- OTP Verification
+- Accessibility Support
+- Secure Login
+- Dashboard
+
+---
+
+### 📊 Apache Spark Analytics
+
+- Spark SQL
+- Scala
+- DataFrames
+- Big Data Analytics
+
+---
+
+### ☕ Java CRM Application
+
+- Java Swing
+- CRUD Operations
+- Dashboard
+- Customer Management
+
+---
+
+# 💻 Tech Stack
+
+### Programming Languages
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js"/>
+
+</p>
+
+---
+
+### Frontend
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react"/>
+
+</p>
+
+---
+
+### Backend
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+
+</p>
+
+---
+
+### Database
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase"/>
+
+</p>
+
+---
+
+### AI & Data Science
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+</p>
+
+- Apache Spark
+- Scala
+- IBM Watson Studio
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+
+---
+
+### Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Apache Spark
+- Scala
+- Machine Learning
+- Deep Learning
+- Generative AI
+- LLMs
+- Cloud Computing
+- Data Engineering
+
+---
+
+# 📊 GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight"/>
+
+</div>
+
+---
+
+# 🔥 GitHub Streak
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Sandhiya2711&theme=tokyonight"/>
+
+</div>
+
+---
+
+# 📈 Contribution Graph
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&theme=tokyo-night"/>
+
+</div>
+
+---
+
+# 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&row=1&column=7"/>
+
+</div>
+
+---
+
+# 💼 Areas of Interest
+
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 📊 Data Science
+- 📈 Data Analytics
+- 💼 Business Intelligence
+- ☁ Cloud Computing
+- 🌐 Full Stack Development
+- 📱 Mobile Application Development
+- 🌾 Smart Agriculture
+- ❄ IoT Healthcare
+- 🔒 Cyber Security
+- 📡 Internet of Things (IoT)
+
+---
+
+# 🏅 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.hackerrank.com/">
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/">
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+<a href="https://www.codechef.com/">
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+# 📫 Connect With Me
+
+<div align="center">
+
+<a href="mailto:sandhiyaganesan727@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="50"/>
+</a>
+
+<a href="https://www.linkedin.com/in/sandhiya-g">
+<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
+</a>
+
+<a href="https://github.com/Sandhiya2711">
+<img src="https://skillicons.dev/icons?i=github" height="50"/>
+</a>
+
+</div>
+
+<div align="center">
+
+📧 **Email:** sandhiyaganesan727@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/sandhiya-g
+
+🌐 **GitHub:** https://github.com/Sandhiya2711
+
+</div>
+
+---
+
+# 💬 Quote
+
+<div align="center">
+
+> ### *"Turning ideas into intelligent solutions through code."*
+
+</div>
+
+---
+
+<div align="center">
+
+## ❤️ Thanks for Visiting My Profile
+
+⭐ If you like my projects, don't forget to **Star** my repositories.
+
+🚀 **Keep Learning • Keep Building • Keep Innovating**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=150&section=footer"/>
+
+</div>
