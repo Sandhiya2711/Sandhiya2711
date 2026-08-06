@@ -1,66 +1,195 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&customColorList=6,12,20,24&text=Sandhiya&fontColor=ffffff&fontSize=55&animation=fadeIn"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=220&section=header&text=Hi,%20I'm%20Sandhiya&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
 # 👋 Hi, I'm Sandhiya
 
-### AI & Data Science Student • Full Stack Developer • AI Enthusiast
+### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 🤖 AI Enthusiast | 📊 Data Analytics
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00F5FF&center=true&vCenter=true&width=800&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Apache+Spark+Developer;Open+Source+Learner"/>
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Apache+Spark+Developer;Open+Source+Learner" />
 
-<p>
-<img src="https://img.shields.io/badge/AI-00F5FF?style=for-the-badge&logo=openai&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-7B68EE?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-00C853?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Full%20Stack-FF9800?style=for-the-badge"/>
-</p>
+![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile+Views&color=0e75b6&style=for-the-badge)
+
+<a href="https://github.com/Sandhiya2711">
+<img src="https://img.shields.io/github/followers/Sandhiya2711?label=Followers&style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/Sandhiya2711">
+<img src="https://img.shields.io/github/stars/Sandhiya2711?affiliations=OWNER&style=for-the-badge"/>
+</a>
 
 </div>
 
 ---
 
-# 👨‍💻 About Me
+# 🌟 About Me
 
-```yaml
-Name        : Sandhiya
-College     : AI & Data Science
-Role        : Full Stack Developer
-Interest    : Artificial Intelligence
-Learning    : Apache Spark | Scala | Cloud
-Goal        : AI Engineer
-```
+🎓 AI & Data Science Student
+
+💻 Passionate Full Stack Developer
+
+🤖 AI & Machine Learning Enthusiast
+
+📊 Data Analytics Explorer
+
+🌾 Interested in Smart Agriculture Solutions
+
+❄ Building IoT-Based Healthcare Applications
+
+⚡ Love solving real-world problems through technology
+
+🌱 Currently learning Apache Spark, Scala, Cloud Computing & Generative AI
+
+🎯 Goal: Become an AI Engineer and Full Stack Developer
 
 ---
 
 # 🚀 Featured Projects
 
-| Project | Description |
-|---------|-------------|
-| 🚛 Smart Cold Chain | AI + IoT Pharmaceutical Monitoring |
-| 🧠 Mental Health Dashboard | Streamlit + IBM Watson |
-| 🗳 AbleVote | Accessible Online Voting |
-| 📊 Spark Analytics | Scala + Apache Spark |
-| ☕ Java CRM | Java Swing Desktop Application |
+### 🚛 Smart Cold-Chain Monitoring & Integrity System
+
+- ESP32 + IoT
+- Temperature Monitoring
+- Humidity Monitoring
+- Shock Detection
+- Tamper Detection
+- Freshness Score
+- AI Dashboard
+- Apache Spark Analytics
+
+---
+
+### 🧠 Mental Health Survey Dashboard
+
+- Python
+- Streamlit
+- IBM Watson Studio
+- Plotly
+- Dashboard
+- Sentiment Analysis
+
+---
+
+### 🗳 AbleVote
+
+Accessible Online Voting System
+
+- OTP Verification
+- Accessibility Support
+- Secure Login
+- Dashboard
+
+---
+
+### 📊 Apache Spark Analytics
+
+- Spark SQL
+- Scala
+- DataFrames
+- Big Data Analytics
+
+---
+
+### ☕ Java CRM Application
+
+- Java Swing
+- CRUD Operations
+- Dashboard
+- Customer Management
 
 ---
 
 # 💻 Tech Stack
 
-<div align="center">
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,scala,spring,js,react,nodejs,express,mysql,mongodb,docker,git,github,vscode,tensorflow,pytorch"/>
+<p align="center">
 
-</div>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js"/>
+
+</p>
 
 ---
 
-# 📈 GitHub Analytics
+### Frontend
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react"/>
+
+</p>
+
+---
+
+### Backend
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=nodejs,express"/>
+
+</p>
+
+---
+
+### Database
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase"/>
+
+</p>
+
+---
+
+### AI & Data Science
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
+
+</p>
+
+- Apache Spark
+- Scala
+- IBM Watson Studio
+- Streamlit
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+
+---
+
+### Tools
+
+<p align="center">
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode"/>
+
+</p>
+
+---
+
+# 🌱 Currently Learning
+
+- Apache Spark
+- Scala
+- Machine Learning
+- Deep Learning
+- Generative AI
+- LLMs
+- Cloud Computing
+- Data Engineering
+
+---
+
+# 📊 GitHub Stats
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight"/>
 
 </div>
 
@@ -70,17 +199,17 @@ Goal        : AI Engineer
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Sandhiya2711&theme=github-dark-blue&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Sandhiya2711&theme=tokyonight"/>
 
 </div>
 
 ---
 
-# 📊 Activity Graph
+# 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&theme=github-dark"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&theme=tokyo-night"/>
 
 </div>
 
@@ -90,51 +219,88 @@ Goal        : AI Engineer
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=algolia&no-bg=true&no-frame=true"/>
+<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&row=1&column=7"/>
 
 </div>
 
 ---
 
-# 💡 Coding Profiles
+# 💼 Areas of Interest
+
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- 📊 Data Science
+- 📈 Data Analytics
+- 💼 Business Intelligence
+- ☁ Cloud Computing
+- 🌐 Full Stack Development
+- 📱 Mobile Application Development
+- 🌾 Smart Agriculture
+- ❄ IoT Healthcare
+- 🔒 Cyber Security
+- 📡 Internet of Things (IoT)
+
+---
+
+# 🏅 Coding Profiles
 
 <div align="center">
 
 <a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-black?style=for-the-badge&logo=leetcode"/>
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 <a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-black?style=for-the-badge&logo=hackerrank"/>
+<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-black?style=for-the-badge&logo=geeksforgeeks"/>
+<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
 </a>
 
 <a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-black?style=for-the-badge&logo=codechef"/>
+<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
 </a>
 
 </div>
 
 ---
 
-# 📬 Connect With Me
+# 📫 Connect With Me
 
 <div align="center">
 
 <a href="mailto:sandhiyaganesan727@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
+<img src="https://skillicons.dev/icons?i=gmail" height="50"/>
 </a>
 
 <a href="https://www.linkedin.com/in/sandhiya-g">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
+<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
 </a>
 
 <a href="https://github.com/Sandhiya2711">
-<img src="https://skillicons.dev/icons?i=github"/>
+<img src="https://skillicons.dev/icons?i=github" height="50"/>
 </a>
+
+</div>
+
+<div align="center">
+
+📧 **Email:** sandhiyaganesan727@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/sandhiya-g
+
+🌐 **GitHub:** https://github.com/Sandhiya2711
+
+</div>
+
+---
+
+# 💬 Quote
+
+<div align="center">
+
+> ### *"Turning ideas into intelligent solutions through code."*
 
 </div>
 
@@ -142,12 +308,12 @@ Goal        : AI Engineer
 
 <div align="center">
 
-> ### 💬 "Turning ideas into intelligent solutions through code."
+## ❤️ Thanks for Visiting My Profile
 
-⭐ **Thanks for visiting my profile!**
+⭐ If you like my projects, don't forget to **Star** my repositories.
 
-🚀 Keep Learning • Keep Building • Keep Innovating
+🚀 **Keep Learning • Keep Building • Keep Innovating**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&section=footer&color=gradient&customColorList=6,12,20,24"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=150&section=footer"/>
 
 </div>
