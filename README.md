@@ -1,15 +1,12 @@
 <div align="center">
 
-# 👋 Hi, I'm **Sandhiya**
+# 👋 Hi, I'm Sandhiya
 
 ### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 🤖 AI Enthusiast | 📊 Data Analytics
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=28&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=900&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Backend+Developer;Building+Smart+AI+Solutions;Always+Learning+New+Technologies" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=26&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Apache+Spark+Developer;Always+Learning+New+Technologies!" />
 
-![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile%20Views&color=0e75b6&style=flat)
-
-[![GitHub followers](https://img.shields.io/github/followers/Sandhiya2711?style=social)](https://github.com/Sandhiya2711)
-[![GitHub stars](https://img.shields.io/github/stars/Sandhiya2711?style=social)](https://github.com/Sandhiya2711)
+![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile+Views&color=0e75b6&style=for-the-badge)
 
 </div>
 
@@ -21,272 +18,185 @@
 
 💻 Passionate Full Stack Developer
 
-🤖 Enthusiastic about Artificial Intelligence & Machine Learning
+🤖 Interested in Artificial Intelligence & Machine Learning
 
-📊 Interested in Data Analytics & Business Intelligence
+📊 Exploring Data Analytics & Business Intelligence
 
-🌐 Love building modern web applications
+⚡ Love solving real-world problems using technology
 
-🚀 Passionate about solving real-world problems using technology
+🌱 Currently learning Cloud Computing, Apache Spark & Deep Learning
 
-🌱 Always learning new technologies and frameworks
-
-🎯 Career Goal: AI Engineer | Full Stack Developer
-
----
-
-# 🌱 Currently Learning
-
-- Python
-- Java
-- C++
-- React.js
-- Node.js
-- Express.js
-- Firebase
-- SQL
-- MongoDB
-- Tailwind CSS
-- Streamlit
-- TensorFlow
-- Deep Learning
-- IBM Watson Studio
-- REST APIs
-- Docker
-
----
-
-# 🚀 Areas of Interest
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 📊 Data Science
-- 📈 Data Analytics
-- 📉 Data Visualization
-- 🌐 Full Stack Development
-- ☁ Cloud Computing
-- 📡 Internet of Things (IoT)
-- 🏥 Healthcare Analytics
-- 🌾 Smart Agriculture
-- ♿ Accessibility Technologies
-- 🔒 Cyber Security
-- 📱 Mobile Applications
-- ⚙ Software Engineering
+🚀 Goal: Become an AI Engineer & Full Stack Developer
 
 ---
 
 # 💻 Tech Stack
 
-## 👨‍💻 Programming Languages
+### 👨‍💻 Programming Languages
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js" />
 </p>
 
 ---
 
-## 🌐 Frontend Development
+### 🌐 Frontend
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind"/>
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react" />
 </p>
 
 ---
 
-## ⚙ Backend Development
+### ⚙ Backend
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ---
 
-## 🗄 Database
+### 🗄 Database
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase" />
 </p>
 
 ---
 
-## 🤖 AI & Data Science
+### 🤖 AI / Data Science
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
 </p>
 
-### Libraries
-
+- Apache Spark
+- Scala
+- IBM Watson Studio
+- Streamlit
 - Pandas
 - NumPy
-- Scikit-Learn
 - Matplotlib
 - Plotly
-- Streamlit
-- TensorFlow
-- Keras
-- OpenCV
 
 ---
 
-## 🛠 Tools
+### ☁ Tools
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,figma"/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,postman" />
 </p>
-
-### Other Platforms
-
-- IBM Watson Studio
-- Google Colab
-- Jupyter Notebook
-- Canva
 
 ---
 
-# 🚀 Skills
+# 🌱 Currently Learning
 
-✅ Full Stack Web Development
-
-✅ Frontend Development
-
-✅ Backend Development
-
-✅ REST API Integration
-
-✅ Database Design
-
-✅ Machine Learning
-
-✅ Data Analytics
-
-✅ Dashboard Development
-
-✅ Problem Solving
-
-✅ Object-Oriented Programming
-
-✅ Git & GitHub
-
-✅ Team Collaboration
+- Apache Spark
+- Scala
+- Machine Learning
+- Deep Learning
+- Generative AI
+- LLMs
+- Cloud Computing
+- Data Engineering
 
 ---
 
 # 🚀 Featured Projects
 
-## 🗳 AbleVote
+## 🚛 Smart Cold-Chain Monitoring & Integrity System
 
-### Accessible Online Voting System for Disabled People
+AI + IoT based pharmaceutical cold-chain monitoring system with:
 
-### Features
-
-- Secure Login
-- OTP Authentication
-- Accessibility Friendly Interface
-- Voice Assistance
-- Inclusive Digital Voting Platform
+- Temperature Monitoring
+- Humidity Monitoring
+- Shock Detection
+- Tamper Detection
+- Freshness Score
+- Dashboard
+- ESP32
+- Apache Spark Analytics
 
 ---
 
 ## 🧠 Mental Health Survey Dashboard
 
-### Streamlit + IBM Watson Studio
+Interactive dashboard developed using:
 
-### Features
+- Python
+- Streamlit
+- Plotly
+- IBM Watson Studio
 
-- Interactive Dashboard
-- Data Analytics
-- Data Visualization
-- Survey Reports
-- Machine Learning Insights
+Features:
 
----
-
-## 🌱 AGROTECH
-
-### AI-powered Oilseed Crop Stress Detection
-
-### Features
-
-- AI Prediction
-- Crop Monitoring
-- Smart Agriculture
+- EDA
+- Sentiment Analysis
+- Interactive Charts
 - Dashboard
-- Weather Analytics
 
 ---
 
-## ❄ Smart Cold Chain Monitoring
+## 🗳 AbleVote
 
-### AI + IoT Vaccine Monitoring System
+Accessible Online Voting System
 
-### Features
+Features:
 
-- Live Temperature Monitoring
-- Humidity Monitoring
-- GPS Tracking
-- Smart Integrity Tag
-- Cloud Dashboard
-- Alert Notifications
-- Tamper Detection
+- Secure Login
+- OTP Authentication
+- Voice Assistance
+- Accessibility Support
 
 ---
 
-## 💧 Borewell Management System
+## 📊 Apache Spark Analytics
 
-### Features
+Projects developed using:
 
-- Customer Management
-- Online Booking
-- GPS Location
-- Invoice Generation
-- Multi-language Support
+- Scala
+- Spark SQL
+- DataFrames
+- Big Data Analytics
 
 ---
 
-## 👥 Customer Relationship Management
+## ☕ Java CRM System
 
-### Java Swing Desktop Application
+Desktop CRM Application using Java Swing.
 
-### Features
+Modules:
 
 - Login
-- Customer Records
-- CRUD Operations
-- Dashboard
+- Customer Management
 - Reports
+- Dashboard
 
 ---
 
-# 📊 GitHub Analytics
+# 📈 GitHub Stats
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Sandhiya2711&theme=tokyonight&hide_border=true"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight"/>
 
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&column=4&margin-w=15&margin-h=15"/>
+<img src="https://streak-stats.demolab.com?user=Sandhiya2711&theme=tokyonight"/>
 
 </p>
 
 ---
 
-# 📈 Contribution Graph
+# 📊 Contribution Graph
 
 <p align="center">
 
@@ -296,67 +206,68 @@
 
 ---
 
-# 🏅 Achievements
+# 🏆 GitHub Trophies
 
-🏆 AI & Data Science Student
+<p align="center">
 
-💻 Full Stack Developer
+<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&row=1&column=7"/>
 
-🤖 AI & Machine Learning Enthusiast
-
-📊 Data Analytics Explorer
-
-🌾 Smart Agriculture Projects
-
-❄ IoT Healthcare Projects
-
-🚀 Open Source Learner
+</p>
 
 ---
 
-# 💡 Coding Profiles
+# 🏅 Certifications
 
-- 💻 LeetCode
-- 💻 HackerRank
-- 💻 GeeksforGeeks
-- 💻 CodeChef
+- IBM Watson Studio
+- Python Programming
+- Java Programming
+- SQL
+- Apache Spark
+- Machine Learning
+
+---
+
+# 💼 Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Data Science
+- Data Analytics
+- Business Intelligence
+- Big Data
+- Deep Learning
+- Computer Vision
+- NLP
+- IoT
+- Cloud Computing
+- Full Stack Development
 
 ---
 
 # 📫 Connect With Me
 
-<div align="center">
+<p align="center">
 
-📧 **Email**
+<a href="YOUR_LINKEDIN">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
 
-**sandhiyaganesan727@gmail.com**
+<a href="mailto:YOUR_EMAIL">
+<img src="https://skillicons.dev/icons?i=gmail"/>
+</a>
 
-💼 **LinkedIn**
+<a href="https://github.com/Sandhiya2711">
+<img src="https://skillicons.dev/icons?i=github"/>
+</a>
 
-https://www.linkedin.com/in/sandhiya-g
-
-🌐 **GitHub**
-
-https://github.com/Sandhiya2711
-
-</div>
-
----
-
-<div align="center">
-
-## 💬 Quote
-
-### *"Turning ideas into intelligent solutions through code."*
+</p>
 
 ---
 
-## ❤️ Thanks for Visiting My Profile
+<div align="center">
 
-⭐ If you like my projects, don't forget to **Star** my repositories.
+### ⭐ Thanks for visiting my profile! ⭐
 
-🚀 Keep Learning • Keep Building • Keep Innovating
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4facfe,100:00f2fe&height=140&section=footer"/>
+### 🚀 Keep Learning • Keep Building • Keep Growing 🚀
 
 </div>
