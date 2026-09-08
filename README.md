@@ -2,18 +2,37 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=220&section=header&text=Hi,%20I'm%20Sandhiya&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
 
-# 👋 Hi, I'm Sandhiya
+# 🚀 Placement-Ready Portfolio | Sandhiya
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Continuous+Learner;Problem+Solver" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=1000&color=00C2FF&center=true&vCenter=true&width=750&lines=AI+%26+Data+Science+Specialist;Full+Stack+Application+Architect;High-Performance+Problem+Solver;Continuous+Learner" />
 
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=Sandhiya2711&label=PORTFOLIO+IMPRESSIONS&color=00C2FF&style=for-the-badge&logo=eye&logoColor=white" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 Performance & Coding Dashboard
+
+<!-- Interactive Animated Activity Graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&bg_color=0D1117&color=00C2FF&line=6A5ACD&point=FFFFFF&area=true&hide_border=true" width="95%" />
+
+<br/><br/>
+
+<!-- Real-time Stats & Streak Cards Side-by-Side -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Sandhiya2711&label=PROFILE+VIEWS&color=00C2FF&style=for-the-badge&logo=eye&logoColor=white" />
-  <a href="https://github.com/Sandhiya2711?tab=followers">
-    <img src="https://img.shields.io/github/followers/Sandhiya2711?label=FOLLOWERS&style=for-the-badge&color=6A5ACD&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://github.com/Sandhiya2711">
-    <img src="https://img.shields.io/github/stars/Sandhiya2711?affiliations=OWNER&style=for-the-badge&color=00C2FF&logo=readdotcv&logoColor=white"/>
-  </a>
+  <img src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF&icon_color=6A5ACD" width="47%" />
+  &nbsp;
+  <img src="https://streak-stats.demolab.com/?user=Sandhiya2711&theme=tokyonight&hide_border=true&background=0D1117&ring=00C2FF&fire=6A5ACD&currStreakLabel=00C2FF" width="47%" />
+</p>
+
+<!-- Most Used Languages Card -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C2FF" width="55%" />
 </p>
 
 </div>
@@ -22,23 +41,21 @@
 
 <div align="center">
 
-## 🛠️ Technical Skills
+## 🛠️ Technical Competency
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,java,c,scala,html,css,javascript,react,nodejs&theme=dark" />
 </p>
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,vscode,postman&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,vscode,postman,linux&theme=dark" />
 </p>
 
-| Category | Skills & Tools |
+| Domain | Core Competencies |
 | :--- | :--- |
-| **Programming Languages** | `Python` `Java` `C` `Scala` `JavaScript` |
-| **Frontend & Backend** | `HTML5` `CSS3` `React` `Node.js` `REST APIs` |
-| **Data Science & AI/ML** | `Pandas` `NumPy` `Scikit-Learn` `Streamlit` `Plotly` `Apache Spark` |
-| **Databases & Cloud** | `MySQL` `MongoDB` `Cloud Basics` |
-| **Tools & Platforms** | `Git` `GitHub` `Docker` `VS Code` `Postman` |
+| **Languages** | `Python` `Java` `C` `Scala` `JavaScript` `SQL` |
+| **Data & AI/ML** | `Pandas` `NumPy` `Scikit-Learn` `Streamlit` `Apache Spark` `Plotly` |
+| **Web Engineering** | `React` `Node.js` `REST APIs` `HTML5/CSS3` |
+| **Infrastructure** | `Git` `Docker` `MySQL` `MongoDB` `Linux CLI` |
 
 </div>
 
@@ -46,20 +63,18 @@
 
 <div align="center">
 
-## 💼 Professional Skills
+## 💼 Professional & Engineering Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/System_Architecture-00C2FF?style=for-the-badge&logo=blueprint&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agile_%26_Scrum-6A5ACD?style=for-the-badge&logo=scrumalliance&logoColor=white" />
-  <img src="https://img.shields.io/badge/Code_Review_%26_Optimization-00C2FF?style=for-the-badge&logo=codefactor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Data_Pipelines_%26_ETL-6A5ACD?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/Technical_Documentation-00C2FF?style=for-the-badge&logo=googledocs&logoColor=white" />
+  <img src="https://img.shields.io/badge/System_Design-00C2FF?style=for-the-badge&logo=blueprint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile_Workflow-6A5ACD?style=for-the-badge&logo=scrumalliance&logoColor=white" />
+  <img src="https://img.shields.io/badge/ETL_Data_Pipelines-00C2FF?style=for-the-badge&logo=apache&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code_Optimization-6A5ACD?style=for-the-badge&logo=codefactor&logoColor=white" />
 </p>
 
-* **System Design & Integration:** End-to-end full stack architecture design matrum API integrations.
-* **Data Engineering Workflow:** Apache Spark vazhiya structured data streaming, processing matrum analytics.
-* **Quality Assurance:** Clean code conventions, modular debugging, matrum version control management.
-* **Product Deployment:** Dashboard visualization matrum interactive data app deployments.
+* **Modular System Design:** Scalable architecture, clean code principles, and efficient data handling.
+* **Pipeline Automation:** Automated workflows for data transformation and machine learning pipelines.
+* **Testing & Version Governance:** Systematic git branch strategies, peer code reviews, and defect isolation.
 
 </div>
 
@@ -67,25 +82,23 @@
 
 <div align="center">
 
-## 🤝 Soft Skills
+## 🤝 Placement Core Soft Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Analytical_Thinking-222?style=for-the-badge&logo=target&logoColor=00C2FF" />
-  <img src="https://img.shields.io/badge/Team_Collaboration-222?style=for-the-badge&logo=airplayvideo&logoColor=6A5ACD" />
-  <img src="https://img.shields.io/badge/Adaptability-222?style=for-the-badge&logo=codestream&logoColor=00C2FF" />
-  <img src="https://img.shields.io/badge/Creative_Problem_Solving-222?style=for-the-badge&logo=lightbulb&logoColor=6A5ACD" />
-  <img src="https://img.shields.io/badge/Active_Learning-222?style=for-the-badge&logo=statuspage&logoColor=00C2FF" />
+  <img src="https://img.shields.io/badge/Analytical_Rigor-222?style=for-the-badge&logo=target&logoColor=00C2FF" />
+  <img src="https://img.shields.io/badge/Team_Synergy-222?style=for-the-badge&logo=slack&logoColor=6A5ACD" />
+  <img src="https://img.shields.io/badge/Fast_Adaptability-222?style=for-the-badge&logo=codestream&logoColor=00C2FF" />
+  <img src="https://img.shields.io/badge/Technical_Articulation-222?style=for-the-badge&logo=probot&logoColor=6A5ACD" />
 </p>
 
-* **Problem Solving & Critical Thinking:** Complex analytical data problems-ah breakdown panni optimize panna therinja approach.
-* **Cross-Functional Collaboration:** Team projects-la smooth communication matrum technical sync maintain pannudhal.
-* **Fast Learner & Adaptability:** Pudhu tech stacks (Generative AI, Cloud, Big Data) seekiram grasp panni implement pannum nature.
-* **Time Management:** Deadlines-ku thagundha padi prioritize panni deliver pannum focus.
+* **Root Cause Diagnostics:** Breaking complex engineering challenges down to first principles.
+* **Cross-Team Communication:** Translating intricate data insights into clear business logic.
+* **Agile Execution:** Rapid onboarding on unfamiliar tech stacks and quick feature turnaround.
 
 </div>
 
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C2FF&height=120&section=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C2FF&height=110&section=footer"/>
 </div>
