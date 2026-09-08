@@ -4,316 +4,88 @@
 
 # 👋 Hi, I'm Sandhiya
 
-### 🚀 AI & Data Science Student | 💻 Full Stack Developer | 🤖 AI Enthusiast | 📊 Data Analytics
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Welcome+to+my+GitHub!;AI+%26+Data+Science+Student;Full+Stack+Developer;Machine+Learning+Enthusiast;Apache+Spark+Developer;Open+Source+Learner" />
-
-![](https://komarev.com/ghpvc/?username=Sandhiya2711&label=Profile+Views&color=0e75b6&style=for-the-badge)
-
-<a href="https://github.com/Sandhiya2711">
-<img src="https://img.shields.io/github/followers/Sandhiya2711?label=Followers&style=for-the-badge"/>
-</a>
-
-<a href="https://github.com/Sandhiya2711">
-<img src="https://img.shields.io/github/stars/Sandhiya2711?affiliations=OWNER&style=for-the-badge"/>
-</a>
-
-</div>
-
----
-
-# 🌟 About Me
-
-🎓 AI & Data Science Student
-
-💻 Passionate Full Stack Developer
-
-🤖 AI & Machine Learning Enthusiast
-
-📊 Data Analytics Explorer
-
-🌾 Interested in Smart Agriculture Solutions
-
-❄ Building IoT-Based Healthcare Applications
-
-⚡ Love solving real-world problems through technology
-
-🌱 Currently learning Apache Spark, Scala, Cloud Computing & Generative AI
-
-🎯 Goal: Become an AI Engineer and Full Stack Developer
-
----
-
-# 🚀 Featured Projects
-
-### 🚛 Smart Cold-Chain Monitoring & Integrity System
-
-- ESP32 + IoT
-- Temperature Monitoring
-- Humidity Monitoring
-- Shock Detection
-- Tamper Detection
-- Freshness Score
-- AI Dashboard
-- Apache Spark Analytics
-
----
-
-### 🧠 Mental Health Survey Dashboard
-
-- Python
-- Streamlit
-- IBM Watson Studio
-- Plotly
-- Dashboard
-- Sentiment Analysis
-
----
-
-### 🗳 AbleVote
-
-Accessible Online Voting System
-
-- OTP Verification
-- Accessibility Support
-- Secure Login
-- Dashboard
-
----
-
-### 📊 Apache Spark Analytics
-
-- Spark SQL
-- Scala
-- DataFrames
-- Big Data Analytics
-
----
-
-### ☕ Java CRM Application
-
-- Java Swing
-- CRUD Operations
-- Dashboard
-- Customer Management
-
----
-
-# 💻 Tech Stack
-
-### Programming Languages
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Continuous+Learner;Problem+Solver" />
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js"/>
-
+  <img src="https://komarev.com/ghpvc/?username=Sandhiya2711&label=PROFILE+VIEWS&color=00C2FF&style=for-the-badge&logo=eye&logoColor=white" />
+  <a href="https://github.com/Sandhiya2711?tab=followers">
+    <img src="https://img.shields.io/github/followers/Sandhiya2711?label=FOLLOWERS&style=for-the-badge&color=6A5ACD&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sandhiya2711">
+    <img src="https://img.shields.io/github/stars/Sandhiya2711?affiliations=OWNER&style=for-the-badge&color=00C2FF&logo=readdotcv&logoColor=white"/>
+  </a>
 </p>
+
+</div>
 
 ---
 
-### Frontend
+<div align="center">
+
+## 🛠️ Technical Skills
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,tailwind,react"/>
-
+  <img src="https://skillicons.dev/icons?i=python,java,c,scala,html,css,javascript,react,nodejs&theme=dark" />
 </p>
-
----
-
-### Backend
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=nodejs,express"/>
-
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,docker,vscode,postman&theme=dark" />
 </p>
+
+| Category | Skills & Tools |
+| :--- | :--- |
+| **Programming Languages** | `Python` `Java` `C` `Scala` `JavaScript` |
+| **Frontend & Backend** | `HTML5` `CSS3` `React` `Node.js` `REST APIs` |
+| **Data Science & AI/ML** | `Pandas` `NumPy` `Scikit-Learn` `Streamlit` `Plotly` `Apache Spark` |
+| **Databases & Cloud** | `MySQL` `MongoDB` `Cloud Basics` |
+| **Tools & Platforms** | `Git` `GitHub` `Docker` `VS Code` `Postman` |
+
+</div>
 
 ---
 
-### Database
+<div align="center">
+
+## 💼 Professional Skills
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,firebase"/>
-
+  <img src="https://img.shields.io/badge/System_Architecture-00C2FF?style=for-the-badge&logo=blueprint&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agile_%26_Scrum-6A5ACD?style=for-the-badge&logo=scrumalliance&logoColor=white" />
+  <img src="https://img.shields.io/badge/Code_Review_%26_Optimization-00C2FF?style=for-the-badge&logo=codefactor&logoColor=white" />
+  <img src="https://img.shields.io/badge/Data_Pipelines_%26_ETL-6A5ACD?style=for-the-badge&logo=apache&logoColor=white" />
+  <img src="https://img.shields.io/badge/Technical_Documentation-00C2FF?style=for-the-badge&logo=googledocs&logoColor=white" />
 </p>
+
+* **System Design & Integration:** End-to-end full stack architecture design matrum API integrations.
+* **Data Engineering Workflow:** Apache Spark vazhiya structured data streaming, processing matrum analytics.
+* **Quality Assurance:** Clean code conventions, modular debugging, matrum version control management.
+* **Product Deployment:** Dashboard visualization matrum interactive data app deployments.
+
+</div>
 
 ---
 
-### AI & Data Science
+<div align="center">
+
+## 🤝 Soft Skills
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch"/>
-
+  <img src="https://img.shields.io/badge/Analytical_Thinking-222?style=for-the-badge&logo=target&logoColor=00C2FF" />
+  <img src="https://img.shields.io/badge/Team_Collaboration-222?style=for-the-badge&logo=airplayvideo&logoColor=6A5ACD" />
+  <img src="https://img.shields.io/badge/Adaptability-222?style=for-the-badge&logo=codestream&logoColor=00C2FF" />
+  <img src="https://img.shields.io/badge/Creative_Problem_Solving-222?style=for-the-badge&logo=lightbulb&logoColor=6A5ACD" />
+  <img src="https://img.shields.io/badge/Active_Learning-222?style=for-the-badge&logo=statuspage&logoColor=00C2FF" />
 </p>
 
-- Apache Spark
-- Scala
-- IBM Watson Studio
-- Streamlit
-- Pandas
-- NumPy
-- Matplotlib
-- Plotly
-
----
-
-### Tools
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode"/>
-
-</p>
-
----
-
-# 🌱 Currently Learning
-
-- Apache Spark
-- Scala
-- Machine Learning
-- Deep Learning
-- Generative AI
-- LLMs
-- Cloud Computing
-- Data Engineering
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sandhiya2711&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sandhiya2711&layout=compact&theme=tokyonight"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Sandhiya2711&theme=tokyonight"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sandhiya2711&theme=tokyo-night"/>
-
-</div>
-
----
-
-# 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Sandhiya2711&theme=tokyonight&row=1&column=7"/>
-
-</div>
-
----
-
-# 💼 Areas of Interest
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning
-- 📊 Data Science
-- 📈 Data Analytics
-- 💼 Business Intelligence
-- ☁ Cloud Computing
-- 🌐 Full Stack Development
-- 📱 Mobile Application Development
-- 🌾 Smart Agriculture
-- ❄ IoT Healthcare
-- 🔒 Cyber Security
-- 📡 Internet of Things (IoT)
-
----
-
-# 🏅 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
-</a>
-
-<a href="https://www.hackerrank.com/">
-<img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"/>
-</a>
-
-<a href="https://www.geeksforgeeks.org/">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
-</a>
-
-<a href="https://www.codechef.com/">
-<img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-# 📫 Connect With Me
-
-<div align="center">
-
-<a href="mailto:sandhiyaganesan727@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" height="50"/>
-</a>
-
-<a href="https://www.linkedin.com/in/sandhiya-g">
-<img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
-</a>
-
-<a href="https://github.com/Sandhiya2711">
-<img src="https://skillicons.dev/icons?i=github" height="50"/>
-</a>
-
-</div>
-
-<div align="center">
-
-📧 **Email:** sandhiyaganesan727@gmail.com
-
-💼 **LinkedIn:** https://www.linkedin.com/in/sandhiya-g
-
-🌐 **GitHub:** https://github.com/Sandhiya2711
-
-</div>
-
----
-
-# 💬 Quote
-
-<div align="center">
-
-> ### *"Turning ideas into intelligent solutions through code."*
+* **Problem Solving & Critical Thinking:** Complex analytical data problems-ah breakdown panni optimize panna therinja approach.
+* **Cross-Functional Collaboration:** Team projects-la smooth communication matrum technical sync maintain pannudhal.
+* **Fast Learner & Adaptability:** Pudhu tech stacks (Generative AI, Cloud, Big Data) seekiram grasp panni implement pannum nature.
+* **Time Management:** Deadlines-ku thagundha padi prioritize panni deliver pannum focus.
 
 </div>
 
 ---
 
 <div align="center">
-
-## ❤️ Thanks for Visiting My Profile
-
-⭐ If you like my projects, don't forget to **Star** my repositories.
-
-🚀 **Keep Learning • Keep Building • Keep Innovating**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C2FF,100:6A5ACD&height=150&section=footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6A5ACD,100:00C2FF&height=120&section=footer"/>
 </div>
