@@ -1,224 +1,63 @@
-<div align="center">
-
-# 🤖 AI.SYSTEM.INIT()
-
-```python
-Loading Developer Profile...
-████████████████████ 100%
-
-Developer : Sandhiya
-Status    : Online 🟢
-Role      : AI & Data Science Engineer
-Mission   : Building Intelligent Solutions
-```
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=28&duration=2500&pause=1000&color=00F5FF&center=true&vCenter=true&width=900&lines=Artificial+Intelligence+Engineer;Full+Stack+Developer;Machine+Learning+Explorer;IoT+Innovator;Future+AI+Architect;Welcome+to+My+Digital+Universe"/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F2027,50:203A43,100:2C5364&text=Sandhiya&fontSize=60&fontColor=00F5FF&animation=fadeIn"/>
-
-</div>
-
----
-
-# 🧠 AI PROFILE
-
-```yaml
-Name        : Sandhiya
-Role        : AI & Data Science Student
-Focus       : Artificial Intelligence
-Experience  : Full Stack Development
-Learning    : Every Single Day
-Goal        : Build AI that improves lives
-Status      : Innovating...
-```
-
----
-
-# 🤖 AI CORE MODULES
-
-```
-🧠 Machine Learning
-
-📊 Data Analytics
-
-🌐 Full Stack Development
-
-📡 Internet of Things
-
-🏥 Healthcare AI
-
-🌾 Smart Agriculture
-
-📈 Business Intelligence
-
-☁ Cloud Computing
-
-⚡ Backend Engineering
-
-🔐 Secure Applications
-```
-
----
-
-# ⚙️ TECH MATRIX
-
-## 👨‍💻 Languages
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,cpp,c,javascript"/>
-</p>
-
-## 🎨 Frontend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react,tailwind"/>
-</p>
-
-## ⚡ Backend
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,express,firebase"/>
-</p>
-
-## 🗄 Database
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase"/>
-</p>
-
-## 🤖 AI Stack
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,tensorflow"/>
-</p>
-
-TensorFlow • Scikit-Learn • Pandas • NumPy • OpenCV • Streamlit • Plotly • Matplotlib
-
----
-
-# 🚀 PROJECT DATABASE
-
-🗳 AbleVote
-
-AI-powered accessible voting system
-
-━━━━━━━━━━━━━━━━━━━━━━━
-
-🧠 Mental Health Dashboard
-
-Machine Learning + Data Analytics
-
-━━━━━━━━━━━━━━━━━━━━━━━
-
-🌾 AGROTECH
-
-AI Crop Prediction Platform
-
-━━━━━━━━━━━━━━━━━━━━━━━
-
-❄ Smart Cold Chain Monitoring
-
-AI + IoT Healthcare Solution
-
-━━━━━━━━━━━━━━━━━━━━━━━
-
-💧 Borewell Management System
-
-Digital Business Platform
-
-━━━━━━━━━━━━━━━━━━━━━━━
-
-👥 CRM Application
-
-Java Desktop Solution
-
----
-
-# 🛰 CURRENT AI TRAINING
-
-```
-Python               ██████████████ 95%
-
-Java                 ████████████   90%
-
-Machine Learning     ███████████    88%
-
-React                █████████      82%
-
-Node.js              ████████       78%
-
-Firebase             ███████        75%
-
-SQL                  ██████████     85%
-
-Data Analytics       ████████████   92%
-```
-
----
-
-# 🧠 DAILY AI PROCESS
-
-```text
-Wake Up
-    │
-    ▼
-Learn Something New
-    │
-    ▼
-Build a Project
-    │
-    ▼
-Debug Errors
-    │
-    ▼
-Push to GitHub
-    │
-    ▼
-Repeat Forever ♾️
-```
-
----
-
-# 💡 AI THINKING ENGINE
-
-```python
-while True:
-
-    Learn()
-
-    Build()
-
-    Improve()
-
-    Share()
-
-    Repeat()
-```
-
----
-
-# 🌍 CONNECT
-
-📧 sandhiyaganesan727@gmail.com
-
-💼 linkedin.com/in/sandhiya-g
-
-🌐 github.com/Sandhiya2711
-
----
-
-<div align="center">
-
-# 🤖 AI MOTTO
-
-### "I don't just write code. I teach machines to solve real-world problems."
-
-### 🚀 Future AI Engineer
-
-### 💙 Powered by Curiosity
-
-### ⭐ Thanks for Visiting
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:007CF0,100:6C63FF&height=180&section=footer"/>
-
+<div align="center">Hi, I'm Sandhiya Ganesan 👋
+Artificial Intelligence & Data Science Undergraduate | Aspiring AI & Data Professional
+<p>
+  <a href="mailto:sandhiyaganesan727@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-DB4437?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/sandhiya-g-785465331"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Sandhiya2711"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>I enjoy learning by building — turning ideas, data and technology into practical solutions.
+</div>👩‍💻 About Me
+- 🎓 B.Tech. Artificial Intelligence and Data Science student at M. Kumarasamy College of Engineering
+- 📊 Interested in Data Analytics, Artificial Intelligence, Machine Learning and application development
+- 🛠️ Learning through hands-on projects, problem-solving and hackathons
+- 🌱 Continuously improving my programming, analytical and software development skills
+- 🤝 Open to internship opportunities, collaborations and entry-level opportunities
+🧰 Technical Skills
+Category	Technologies
+Programming	Python · Java · SQL · R
+Data & BI	Excel · Power BI · IBM Cognos · IBM Watson Studio
+Database	MySQL · Firebase
+Development Tools	Jupyter Notebook · VS Code · Git · GitHub
+Other	Data Preparation · Data Analysis · Data Visualization · Scala
+
+
+🚀 Featured Projects
+1. Cold Chain Compliance Indicator Tag for Sensitive Medicines
+An IoT-based compliance indicator concept for monitoring sensitive medicines during transportation.
+- Monitors temperature, humidity, shock and tamper conditions using sensors.
+- Uses Firebase for real-time sensor data storage and monitoring.
+- Includes Sender and Receiver dashboards.
+- Uses Scala-based processing to analyze sensor readings and generate alerts.
+Technologies: IoT · Sensors · Firebase · Scala · Web Dashboard
+2. AbleVote – Accessible Online Voting System
+An accessible online voting platform designed to improve usability for voters with disabilities.
+- Includes voice assistance and Tamil language support.
+- Implements registration, OTP authentication and voting workflow.
+- Includes dashboard and disability certificate verification modules.
+Technologies: Web Development · Accessibility · Voice Assistance
+3. CropNexa – BI Web App for Oilseed Farming
+A business intelligence web application concept for organizing agricultural and environmental information.
+- Presents farming information through interactive visualizations.
+- Converts agricultural data into understandable insights.
+- Supports data-driven decision-making in oilseed farming.
+Technologies: Business Intelligence · Data Analytics · Data Visualization
+💼 Experience
+Data Analytics Intern — Aveon Infotech
+- Worked with datasets involving data preparation, analysis, visualization and interpretation.
+- Practiced identifying patterns and presenting meaningful insights.
+- Gained exposure to professional data analytics workflows.
+🎓 Education
+M. Kumarasamy College of Engineering
+B.Tech. — Artificial Intelligence and Data Science
+2024 – Present · CGPA: 7.52 (through Semester 4)
+
+RKV Matric Higher Secondary School
+Higher Secondary · March 2022 · 76%
+📜 Certifications
+- IBM — Data Analytics / Data Science
+- NPTEL — Technical Certification
+📫 Connect With Me
+- Email: sandhiyaganesan727@gmail.com
+- LinkedIn: linkedin.com/in/sandhiya-g-785465331
+- GitHub: github.com/Sandhiya2711
+<div align="center">“Learning continuously. Building thoughtfully. Growing every day.”
 </div>
